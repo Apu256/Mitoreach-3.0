@@ -1,0 +1,6 @@
+biopython
+numpy
+matplotlib
+streamlit
+pandas
+Pillow
